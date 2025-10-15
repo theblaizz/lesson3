@@ -3,3 +3,4 @@ class Smartphone:
         self.brend = brend
         self.model = model
         self.namber = namber
+
