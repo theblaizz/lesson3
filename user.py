@@ -1,6 +1,6 @@
 class User:
     def __init__(self, first_name, last_name):
-        self.first_name = first_name:
+        self.first_name = first_name
         self.last_name = last_name
 
     def get_first_name(self):
@@ -10,7 +10,7 @@ class User:
         return self.last_name
 
     def get_User_info(self):
-        return f"User: {self.first_name}, last_name: {self.last_name}"
+        return f"Alex: {self.first_name}, Albon: {self.last_name}"
     
     def getUser(self):
         return self.lesson_3_task_1

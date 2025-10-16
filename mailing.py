@@ -8,5 +8,4 @@ class Mailing:
         self.track = track
 
     def __str__(self):
-        from_address_str = ", ".join([str(from_address) for from_address in self.from_address])
-        return f"{self.to_address} стоимость : {from_address_str}"
+        return f"Отправление {self.track} из {self.from_address} в {self.to_address}. Стоимость {self.cost} рублей."

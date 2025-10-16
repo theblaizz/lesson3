@@ -5,6 +5,6 @@ address = Address("11111", "Ростов-на-Дону","просп.Ленина
 Address1 = Address("11111", "Ростов-на-Дону","Врубовая" , "32", "1")
 Address2 = Address("11111", "Ростов-на-Дону","Аксаковская" , "15", "15")
 
-mailing = Mailing(address, [Address1, Address2])
+mailing = Mailing(Address1, Address2, 1000, "111122")
 
-print(Mailing)
+print(mailing)
